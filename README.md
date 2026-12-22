@@ -130,7 +130,7 @@ cd Acronym_Detection_Project
 ### 3. Install the required libraries
 
 ```bash
-pip install pandas numpy scikit-learn flask -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ### 4. Run the Flask application
