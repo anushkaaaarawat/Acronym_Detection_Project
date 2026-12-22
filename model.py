@@ -57,7 +57,7 @@ def predict_acronym(user_input):
     # EXACT MATCH
     # ======================================
 
-    exact_match = df[df["acronym"] == user_input]
+    exact_match = df[df["acronym"].str.upper() == user_input]
 
     if not exact_match.empty:
 
