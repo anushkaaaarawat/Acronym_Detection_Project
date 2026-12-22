@@ -17,7 +17,7 @@ print("Number of records:", len(df))
 # 2. DATA PREPROCESSING
 # ==========================================
 
-df["acronym"] = df["acronym"].astype(str).str.strip().str.upper()
+df["acronym"] = df["acronym"].astype(str).str.strip()
 df["full_form"] = df["full_form"].astype(str).str.strip()
 df["category"] = df["category"].astype(str).str.strip()
 df["level"] = df["level"].astype(str).str.strip()
