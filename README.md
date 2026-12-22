@@ -53,7 +53,12 @@ Acronym_Detection_Project/
 ├── model.py
 ├── evaluate.py
 ├── dataset.csv
+├── requirements.txt
+├── Dockerfile
 ├── README.md
+│
+├── k8s/
+│   └── deployment.yaml
 │
 ├── templates/
 │   └── index.html
@@ -73,6 +78,9 @@ Acronym_Detection_Project/
 | `templates/index.html` | Frontend HTML page                                    |
 | `static/style.css`     | CSS styling for the web interface                     |
 | `README.md`            | Project documentation                                 |
+| `requirements.txt`     | Python libraries needed to run the project            |
+| `Dockerfile`           | Builds a Docker image of the application              |
+| `k8s/deployment.yaml`  | Kubernetes deployment and service configuration       |
 
 ---
 
@@ -122,7 +130,7 @@ cd Acronym_Detection_Project
 ### 3. Install the required libraries
 
 ```bash
-pip install pandas numpy scikit-learn flask
+pip install pandas numpy scikit-learn flask -r requirements.txt
 ```
 
 ### 4. Run the Flask application
